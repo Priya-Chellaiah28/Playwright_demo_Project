@@ -11,5 +11,21 @@
   "devDependencies": {
     "@playwright/test": "^1.58.1",
     "@types/node": "^25.2.1"
-  }
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "dependencies": {
+    "playwright": "^1.58.1",
+    "playwright-core": "^1.58.1",
+    "undici-types": "^7.16.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Priya-Chellaiah28/Playwright_demo_Project.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Priya-Chellaiah28/Playwright_demo_Project/issues"
+  },
+  "homepage": "https://github.com/Priya-Chellaiah28/Playwright_demo_Project#readme"
 }
